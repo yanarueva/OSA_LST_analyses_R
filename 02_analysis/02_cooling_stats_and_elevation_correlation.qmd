@@ -2,7 +2,7 @@
 title: "cooling"
 format: html
 editor_options: 
-  chunk_output_type: inline
+  chunk_output_type: console
 ---
 
 # Load prerequisite
@@ -40,6 +40,7 @@ monthly_pairs <- monthly_pairs |>
   ) |>
   mutate(year = factor(year))
 
+monthly_pairs
 ```
 
 ```{r}
@@ -467,3 +468,5 @@ turning_points |>
     mean_fitted_cooling = round(mean(fitted_cooling),2)
   )
 ```
+
+### 

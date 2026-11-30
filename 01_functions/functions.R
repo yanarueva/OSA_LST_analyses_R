@@ -1,4 +1,4 @@
-# -----------------------------------------------------------------
+
 plot_raw<- function (df, elev_range) {
   ggplot(df, aes(x = date, y = lst, color = landcover)
   ) +
